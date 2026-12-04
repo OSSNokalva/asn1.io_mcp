@@ -83,6 +83,18 @@ Encodes an ASN.1 value string into hex or base64 encoded binary data according t
 * `dataFormat` (string, optional): Desired format of the output encoded data (`hex` or `base64`). Defaults to `hex`.
 * `userId` (string, optional): Email address to link the request to an asn1.io user account.
 
+### **`json_to_asn1_schema`**
+
+Converts a JSON message (data sample/instance) or a JSON Schema into an ASN.1 schema definition.
+
+**Arguments:**
+
+* `jsonContent` (string, required): The JSON content to convert (either a JSON message/data instance or a JSON Schema document).
+* `inputType` (string, required): Specifies the type of `jsonContent`: `'message'` (JSON data instance) or `'schema'` (JSON Schema).
+* `generateDefaults` (boolean, optional): Generate `DEFAULT` values for primitive types (applicable when `inputType` is `'message'`). Defaults to `false`.
+* `makeExtensible` (boolean, optional): Make generated ASN.1 objects extensible (adds `...` extension markers for `'message'`, or allows extensibility instead of forcing `"additionalProperties": false` for `'schema'`). Defaults to `false`.
+* `userId` (string, optional): Email address to link the request to an asn1.io user account.
+
 ## **Usage Example**
 
 Once connected, simply ask your AI agent:
