@@ -24,7 +24,7 @@ Add the following to your `cline_mcp_settings.json` (or the equivalent configura
   "mcpServers": {
     "asn1-compiler": {
       "type": "streamableHttp",
-      "url": "https://asn1.io/mcp",
+      "url": "https://asn1.io/mcp"
     }
   }
 }
